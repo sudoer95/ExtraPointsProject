@@ -26,17 +26,8 @@ public class MazeExplorer {
             
         }
 
-        // remove after debug
-        for(int i = 0; i < display_maze.length; i++){
-            for(int j = 0; j < display_maze[i].length; j++){
-                System.out.print(display_maze[i][j] + " ");
-            }
-            System.out.print("\n");
-        }
-
         int player_x = 1;
         int player_y = 1;
-        int player_prev_x, player_prev_y;
         int movecount = 0;
 
         int e = 1;
